@@ -190,3 +190,4 @@ def reset_config():
     """Reset global configuration (useful for testing)."""
     global _global_config
     _global_config = None
+
