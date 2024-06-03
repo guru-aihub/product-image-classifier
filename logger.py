@@ -86,3 +86,4 @@ def get_logger(name: str = 'product_classifier', **kwargs) -> logging.Logger:
     if _global_logger is None:
         _global_logger = setup_logger(name, **kwargs)
     return _global_logger
+
