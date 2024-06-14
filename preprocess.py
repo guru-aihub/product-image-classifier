@@ -146,3 +146,4 @@ def enhance_image_quality(image_path, output_path=None):
         cv2.imwrite(output_path, enhanced)
     
     return enhanced
+
