@@ -147,3 +147,4 @@ def enhance_image_quality(image_path, output_path=None):
     
     return enhanced
 
+
