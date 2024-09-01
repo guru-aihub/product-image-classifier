@@ -143,3 +143,4 @@ def get_model_summary(model):
     summary = buffer.getvalue()
     
     return summary
+
