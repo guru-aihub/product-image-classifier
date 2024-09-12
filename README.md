@@ -150,3 +150,4 @@ When you classify an image, you get something like:
 - The best model (based on validation accuracy) is saved automatically
 
 That's pretty much it. The code is straightforward - if you need to customize something, just edit the relevant Python files.
+
