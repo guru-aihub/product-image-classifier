@@ -158,3 +158,4 @@ def create_progress_callback(total: int, description: str = "Processing"):
             print()  # New line when complete
     
     return callback
+
